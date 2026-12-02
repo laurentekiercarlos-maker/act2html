@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px;
+    background: linear-gradient(135deg, lightblue, whitesmoke, lavender);
+    color: black;
+}
+
+.titles {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid gray;
+    box-shadow: 0 6px 18px lightgray;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card1 {
+    border-color: black;
+}
+
+.card2 {
+    border-color: silver;
+}
+
+.card3 {
+    border-color: orange;
+}
+
+.card4 {
+    border-color: pink;
+}
+
+.card5 {
+    border-color: purple;
+}
+
+.card6 {
+    border-color: gold;
+}
+
+.card-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-title {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: dimgray;
+    text-align: justify;
+}
